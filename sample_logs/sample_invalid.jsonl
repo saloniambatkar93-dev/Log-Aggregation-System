@@ -1,0 +1,4 @@
+{"message": "", "service": "demo", "level": "INFO"}
+{"message": "no service here", "level": "INFO"}
+{"message": "bad level", "service": "demo", "level": "LOUD"}
+{"message": "this one is fine", "service": "demo", "level": "INFO"}

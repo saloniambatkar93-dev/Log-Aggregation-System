@@ -1,0 +1,400 @@
+2026-12-10 12:00:09.256 DEBUG api-gateway: Routing request_id=4cc7cda21f2f to upstream
+2026-12-10 12:08:26.726 INFO user-service: Avatar uploaded by user=153
+2026-12-10 12:17:27.296 INFO database-service: Checkpoint completed in 962ms
+2026-12-10 12:22:23.030 ERROR user-service: User 768 not found status 404
+2026-12-10 12:22:26.601 INFO payment-service: Refund issued for order=68830
+2026-12-10 12:24:23.219 ERROR user-service: Failed to update profile for user=257: ValidationError
+2026-12-10 12:30:49.495 INFO database-service: Checkpoint completed in 4525ms
+2026-12-10 12:31:03.865 DEBUG api-gateway: Routing request_id=b92da22b21df to upstream
+2026-12-10 12:34:49.817 DEBUG payment-service: Gateway response parsed in 1880ms
+2026-12-10 12:40:14.566 INFO api-gateway: GET /api/products status 200 in 2864ms from 10.1.135.34
+2026-12-10 12:46:23.124 ERROR auth-service: JWT signature verification failed: InvalidSignatureError
+2026-12-10 12:46:56.875 INFO api-gateway: POST /api/orders status 201 in 1867ms from 10.2.156.182
+2026-12-10 12:48:21.386 WARNING auth-service: Multiple failed login attempts for user=637 from 10.2.4.78
+2026-12-10 12:53:17.850 INFO api-gateway: POST /api/orders status 201 in 3469ms from 10.0.96.225
+2026-12-10 12:53:23.767 INFO api-gateway: GET /api/users/690 status 200 in 4290ms
+2026-12-10 13:00:02.947 WARNING auth-service: Multiple failed login attempts for user=831 from 10.3.176.63
+2026-12-10 13:01:17.212 ERROR database-service: Query failed: OperationalError too many connections
+2026-12-10 13:01:29.088 INFO database-service: Backup finished successfully
+2026-12-10 13:10:04.198 INFO user-service: Avatar uploaded by user=527
+2026-12-10 13:14:03.361 INFO api-gateway: GET /api/products status 200 in 1577ms from 10.0.76.62
+2026-12-10 13:25:30.438 INFO api-gateway: GET /api/users/760 status 200 in 3173ms
+2026-12-10 13:26:05.334 INFO user-service: Avatar uploaded by user=306
+2026-12-10 13:30:41.582 INFO api-gateway: GET /api/products status 200 in 1972ms from 10.1.156.117
+2026-12-10 13:32:44.005 WARNING database-service: Connection pool 80% used
+2026-12-10 13:34:46.743 INFO api-gateway: GET /api/products status 200 in 2349ms from 10.0.254.214
+2026-12-10 13:37:34.061 DEBUG payment-service: Building payment request order=53383
+2026-12-10 13:38:08.898 WARNING api-gateway: Rate limit exceeded for 10.1.82.118
+2026-12-10 13:41:32.654 DEBUG auth-service: Token cache lookup for user=947 took 3712ms
+2026-12-10 13:44:17.048 WARNING payment-service: Retrying charge for order=77763 (attempt 2)
+2026-12-10 13:46:46.956 INFO user-service: User 467 updated profile
+2026-12-10 13:49:15.135 ERROR api-gateway: Bad gateway: upstream connect error
+2026-12-10 13:49:16.607 INFO payment-service: Invoice generated for order=35032
+2026-12-10 13:52:03.774 INFO api-gateway: GET /api/users/398 status 200 in 2501ms
+2026-12-10 13:53:50.910 DEBUG api-gateway: Header validation passed request_id=8caef9ec6d44
+2026-12-10 13:53:53.785 WARNING payment-service: Payment gateway slow: 3198ms
+2026-12-10 13:57:22.773 INFO auth-service: User 245 logged out
+2026-12-10 13:58:09.152 ERROR database-service: Replication slot lag 216ms
+2026-12-10 14:01:10.264 INFO payment-service: Payment succeeded order=36440 amount=576.36 USD
+2026-12-10 14:05:14.904 DEBUG database-service: Connection pool size=802.69
+2026-12-10 14:06:23.962 WARNING auth-service: Token for user=693 expires in 30s
+2026-12-10 14:10:24.141 DEBUG payment-service: Building payment request order=71573
+2026-12-10 14:17:05.678 WARNING payment-service: Card expiring soon for user=846
+2026-12-10 14:29:04.362 INFO api-gateway: GET /api/users/128 status 200 in 3736ms
+2026-12-10 14:38:57.951 ERROR auth-service: Invalid credentials for user=210 from 10.3.64.39
+2026-12-10 14:39:52.524 INFO user-service: New user registered user=760
+2026-12-10 14:44:59.779 ERROR auth-service: Invalid credentials for user=822 from 10.1.67.22
+2026-12-10 14:46:01.061 INFO database-service: Checkpoint completed in 3179ms
+2026-12-10 14:55:34.142 DEBUG payment-service: Building payment request order=65381
+2026-12-10 14:57:16.172 DEBUG auth-service: Session store ping ok (332ms)
+2026-12-10 14:57:17.291 ERROR database-service: Deadlock detected between transactions 91134
+2026-12-10 15:04:10.161 ERROR database-service: Query failed: OperationalError too many connections
+2026-12-10 15:09:40.130 DEBUG auth-service: Token cache lookup for user=324 took 4547ms
+2026-12-10 15:10:14.625 INFO api-gateway: POST /api/orders status 201 in 294ms from 10.3.76.46
+2026-12-10 15:19:26.295 ERROR database-service: Query failed: OperationalError too many connections
+2026-12-10 15:29:42.500 DEBUG payment-service: Gateway response parsed in 3030ms
+2026-12-10 15:30:12.188 INFO payment-service: Invoice generated for order=24089
+2026-12-10 15:34:29.550 WARNING api-gateway: Slow upstream response 1698ms for GET /api/orders
+2026-12-10 15:34:58.438 INFO auth-service: Password reset email queued for user=597
+2026-12-10 15:37:30.905 INFO auth-service: Password reset email queued for user=936
+2026-12-10 15:44:48.725 INFO api-gateway: GET /api/users/855 status 200 in 2376ms
+2026-12-10 15:53:32.862 DEBUG api-gateway: Routing request_id=fc9476b1a18b to upstream
+2026-12-10 15:54:41.243 WARNING payment-service: Payment gateway slow: 2473ms
+2026-12-10 15:55:27.657 DEBUG auth-service: Session store ping ok (1404ms)
+2026-12-10 16:14:35.422 INFO user-service: Avatar uploaded by user=445
+2026-12-10 16:19:21.429 INFO api-gateway: GET /api/users/198 status 200 in 2962ms
+2026-12-10 16:21:08.670 ERROR api-gateway: Upstream payment-service returned status 502
+2026-12-10 16:22:40.205 INFO api-gateway: POST /api/orders status 201 in 3270ms from 10.3.226.109
+2026-12-10 16:23:20.219 ERROR database-service: Deadlock detected between transactions 94320
+2026-12-10 16:26:47.685 INFO user-service: Avatar uploaded by user=649
+2026-12-10 16:27:50.978 DEBUG api-gateway: Header validation passed request_id=c080aba49e07
+2026-12-10 16:31:19.613 INFO api-gateway: GET /api/users/116 status 200 in 3521ms
+2026-12-10 16:32:40.126 INFO payment-service: Invoice generated for order=24566
+2026-12-10 16:42:21.474 DEBUG auth-service: Session store ping ok (194ms)
+2026-12-10 16:43:13.015 INFO user-service: New user registered user=450
+2026-12-10 16:50:00.953 DEBUG api-gateway: Routing request_id=1f4a8ca1ab85 to upstream
+2026-12-10 16:52:42.266 INFO payment-service: Invoice generated for order=45338
+2026-12-10 16:57:32.810 INFO auth-service: User 654 logged out
+2026-12-10 17:00:02.507 INFO auth-service: Password reset email queued for user=202
+2026-12-10 17:04:48.645 CRITICAL api-gateway: All upstreams down, returning 503 to every client
+2026-12-10 17:07:17.912 INFO api-gateway: POST /api/orders status 201 in 1020ms from 10.3.71.241
+2026-12-10 17:15:12.134 DEBUG auth-service: Token cache lookup for user=146 took 957ms
+2026-12-10 17:15:36.016 DEBUG user-service: Loaded profile for user=582 in 2082ms
+2026-12-10 17:17:38.902 DEBUG user-service: Cache hit for user=248
+2026-12-10 17:34:54.375 DEBUG auth-service: Session store ping ok (2737ms)
+2026-12-10 17:41:21.787 INFO database-service: Checkpoint completed in 665ms
+2026-12-10 17:43:41.511 INFO database-service: Vacuum completed on table orders
+2026-12-10 17:44:35.660 INFO api-gateway: GET /api/products status 200 in 999ms from 10.2.232.127
+2026-12-10 17:48:43.299 ERROR auth-service: LDAP connection timeout after 3904ms
+2026-12-10 17:56:59.507 INFO user-service: Avatar uploaded by user=330
+2026-12-10 18:02:39.182 WARNING user-service: Profile image too large for user=151
+2026-12-10 18:05:43.636 CRITICAL payment-service: Payment gateway unavailable: all charges failing
+2026-12-10 18:10:11.915 WARNING api-gateway: Deprecated API version v1 used by 10.0.137.40
+2026-12-10 18:14:57.985 INFO api-gateway: POST /api/orders status 201 in 3070ms from 10.2.89.29
+2026-12-10 18:18:57.426 INFO payment-service: Invoice generated for order=57069
+2026-12-10 18:19:23.184 WARNING payment-service: Payment gateway slow: 4464ms
+2026-12-10 18:32:04.344 INFO api-gateway: POST /api/orders status 201 in 1532ms from 10.0.59.133
+2026-12-10 18:32:50.463 INFO auth-service: User 816 logged out
+2026-12-10 18:36:01.751 INFO auth-service: User 151 logged in from 10.2.124.254
+2026-12-10 18:36:12.157 WARNING database-service: Connection pool 80% used
+2026-12-10 18:36:23.591 INFO user-service: New user registered user=449
+2026-12-10 18:37:20.863 WARNING api-gateway: Slow upstream response 4706ms for GET /api/orders
+2026-12-10 18:39:04.061 DEBUG api-gateway: Routing request_id=2f9f02e5ea7c to upstream
+2026-12-10 18:39:20.774 INFO database-service: Backup finished successfully
+2026-12-10 18:39:49.222 INFO payment-service: Refund issued for order=62742
+2026-12-10 18:40:47.834 INFO user-service: User 500 updated profile
+2026-12-10 18:47:07.673 INFO user-service: New user registered user=856
+2026-12-10 18:52:31.091 CRITICAL auth-service: Auth database unreachable: ConnectionRefusedError
+2026-12-10 18:54:00.019 WARNING user-service: Profile image too large for user=240
+2026-12-10 19:00:36.831 INFO user-service: New user registered user=725
+2026-12-10 19:05:07.641 DEBUG auth-service: Token cache lookup for user=441 took 2484ms
+2026-12-10 19:05:09.912 INFO payment-service: Payment succeeded order=28373 amount=382.58 USD
+2026-12-10 19:10:45.272 DEBUG database-service: Query plan cached for statement 54375
+2026-12-10 19:12:34.820 INFO api-gateway: GET /api/users/157 status 200 in 1428ms
+2026-12-10 19:13:12.217 WARNING user-service: Profile image too large for user=264
+2026-12-10 19:17:17.551 INFO auth-service: Token refreshed for user=638
+2026-12-10 19:21:32.903 INFO payment-service: Refund issued for order=80284
+2026-12-10 19:22:42.817 WARNING api-gateway: Slow upstream response 2361ms for GET /api/orders
+2026-12-10 19:31:05.949 INFO auth-service: Token refreshed for user=904
+2026-12-10 19:39:20.906 DEBUG user-service: Loaded profile for user=113 in 3323ms
+2026-12-10 19:40:26.369 INFO user-service: New user registered user=975
+2026-12-10 19:42:04.422 DEBUG api-gateway: Header validation passed request_id=d6642fe8a21c
+2026-12-10 19:49:19.061 INFO user-service: New user registered user=195
+2026-12-10 19:53:53.803 DEBUG payment-service: Gateway response parsed in 3140ms
+2026-12-10 19:56:44.366 INFO user-service: Avatar uploaded by user=737
+2026-12-10 19:57:12.303 DEBUG user-service: Loaded profile for user=282 in 3981ms
+2026-12-10 19:59:22.528 INFO payment-service: Refund issued for order=28141
+2026-12-10 20:05:26.755 ERROR auth-service: Invalid credentials for user=989 from 10.2.7.88
+2026-12-10 20:05:36.824 ERROR user-service: Search index sync failed: TimeoutError
+2026-12-10 20:07:07.668 INFO api-gateway: GET /api/products status 200 in 1165ms from 10.3.112.169
+2026-12-10 20:10:34.383 INFO auth-service: User 575 logged out
+2026-12-10 20:12:34.854 DEBUG api-gateway: Header validation passed request_id=b783e1d5d264
+2026-12-10 20:15:15.886 DEBUG auth-service: Token cache lookup for user=287 took 2518ms
+2026-12-10 20:18:16.582 DEBUG database-service: Connection pool size=547.56
+2026-12-10 20:19:19.165 INFO auth-service: User 460 logged out
+2026-12-10 20:26:27.521 DEBUG api-gateway: Routing request_id=ded7945e980b to upstream
+2026-12-10 20:27:29.095 INFO api-gateway: GET /api/users/826 status 200 in 331ms
+2026-12-10 20:28:58.718 WARNING payment-service: Retrying charge for order=81945 (attempt 2)
+2026-12-10 20:31:42.644 INFO api-gateway: GET /api/users/331 status 200 in 3631ms
+2026-12-10 20:32:08.439 INFO payment-service: Payment succeeded order=97350 amount=254.37 USD
+2026-12-10 20:43:35.986 CRITICAL user-service: Data corruption detected in users table
+2026-12-10 20:44:33.640 INFO database-service: Checkpoint completed in 117ms
+2026-12-10 20:50:19.953 INFO api-gateway: POST /api/orders status 201 in 3902ms from 10.2.204.92
+2026-12-10 20:54:11.177 WARNING auth-service: Multiple failed login attempts for user=954 from 10.1.139.145
+2026-12-10 20:57:12.468 INFO api-gateway: POST /api/orders status 201 in 331ms from 10.3.224.21
+2026-12-10 21:01:29.211 DEBUG auth-service: Token cache lookup for user=179 took 3537ms
+2026-12-10 21:02:25.411 INFO auth-service: Token refreshed for user=341
+2026-12-10 21:05:07.410 CRITICAL user-service: Data corruption detected in users table
+2026-12-10 21:05:18.822 INFO auth-service: User 492 logged out
+2026-12-10 21:05:21.367 DEBUG auth-service: Session store ping ok (3383ms)
+2026-12-10 21:05:34.032 WARNING api-gateway: Rate limit exceeded for 10.3.62.134
+2026-12-10 21:07:21.699 INFO user-service: New user registered user=438
+2026-12-10 21:09:28.265 DEBUG user-service: Cache hit for user=336
+2026-12-10 21:09:49.643 INFO user-service: New user registered user=154
+2026-12-10 21:12:21.663 INFO api-gateway: GET /api/users/661 status 200 in 3660ms
+2026-12-10 21:15:49.550 INFO auth-service: User 671 logged out
+2026-12-10 21:16:58.863 INFO payment-service: Payment succeeded order=69759 amount=656.41 USD
+2026-12-10 21:17:41.826 INFO auth-service: User 912 logged in from 10.3.252.78
+2026-12-10 21:24:41.389 INFO api-gateway: GET /api/users/760 status 200 in 619ms
+2026-12-10 21:26:36.300 INFO payment-service: Refund issued for order=91506
+2026-12-10 21:26:45.274 INFO api-gateway: GET /api/products status 200 in 125ms from 10.0.212.6
+2026-12-10 21:27:07.027 DEBUG api-gateway: Header validation passed request_id=b29769b2f2cf
+2026-12-10 21:29:23.397 WARNING payment-service: Card expiring soon for user=431
+2026-12-10 21:29:41.407 WARNING auth-service: Token for user=187 expires in 30s
+2026-12-10 21:31:00.808 INFO api-gateway: GET /api/users/714 status 200 in 876ms
+2026-12-10 21:31:16.155 DEBUG database-service: Query plan cached for statement 71352
+2026-12-10 21:33:02.894 DEBUG auth-service: Session store ping ok (1986ms)
+2026-12-10 21:39:15.253 INFO api-gateway: GET /api/users/482 status 200 in 3886ms
+2026-12-10 21:45:47.193 INFO payment-service: Payment succeeded order=86662 amount=516.86 USD
+2026-12-10 21:49:10.074 WARNING payment-service: Card expiring soon for user=402
+2026-12-10 21:54:56.708 WARNING api-gateway: Deprecated API version v1 used by 10.1.44.183
+2026-12-10 21:59:19.962 WARNING database-service: Disk usage at 82%
+2026-12-10 22:00:46.649 WARNING user-service: Email bounce for user=960
+2026-12-10 22:01:15.228 INFO payment-service: Payment succeeded order=88372 amount=433.92 USD
+2026-12-10 22:01:28.441 ERROR api-gateway: GET /api/orders status 500 in 2002ms
+2026-12-10 22:04:13.108 INFO api-gateway: GET /api/products status 200 in 2225ms from 10.0.222.76
+2026-12-10 22:05:23.141 INFO database-service: Vacuum completed on table orders
+2026-12-10 22:06:42.135 INFO payment-service: Invoice generated for order=98111
+2026-12-10 22:08:04.218 WARNING database-service: Disk usage at 82%
+2026-12-10 22:11:21.361 DEBUG user-service: Cache hit for user=631
+2026-12-10 22:16:07.757 INFO api-gateway: GET /api/products status 200 in 1395ms from 10.0.232.81
+2026-12-10 22:20:31.302 CRITICAL payment-service: Ledger write failed: IntegrityError, payments halted
+2026-12-10 22:21:05.510 DEBUG api-gateway: Routing request_id=d6f34d9bb918 to upstream
+2026-12-10 22:21:52.222 DEBUG api-gateway: Header validation passed request_id=91bd4f306b1a
+2026-12-10 22:28:51.691 INFO user-service: User 274 updated profile
+2026-12-10 22:32:11.306 INFO api-gateway: POST /api/orders status 201 in 1552ms from 10.3.1.18
+2026-12-10 22:32:50.637 ERROR auth-service: JWT signature verification failed: InvalidSignatureError
+2026-12-10 22:32:59.575 INFO payment-service: Invoice generated for order=29446
+2026-12-10 22:36:39.366 DEBUG user-service: Cache hit for user=609
+2026-12-10 22:51:13.770 INFO payment-service: Refund issued for order=62194
+2026-12-10 22:56:27.268 DEBUG auth-service: Token cache lookup for user=880 took 1907ms
+2026-12-10 23:01:22.876 DEBUG payment-service: Building payment request order=13317
+2026-12-10 23:01:48.787 CRITICAL api-gateway: TLS certificate expired
+2026-12-10 23:04:18.601 WARNING auth-service: Rate limit close to threshold for 10.3.137.153
+2026-12-10 23:05:52.553 WARNING user-service: Profile image too large for user=588
+2026-12-10 23:12:41.986 INFO auth-service: Token refreshed for user=452
+2026-12-10 23:17:32.849 ERROR user-service: Failed to update profile for user=716: ValidationError
+2026-12-10 23:25:56.099 INFO user-service: User 614 updated profile
+2026-12-10 23:26:33.057 DEBUG api-gateway: Header validation passed request_id=c2d031ad1bc6
+2026-12-10 23:27:44.080 INFO api-gateway: GET /api/products status 200 in 3775ms from 10.3.113.52
+2026-12-10 23:39:20.645 INFO payment-service: Refund issued for order=63170
+2026-12-10 23:41:02.972 WARNING user-service: Profile image too large for user=607
+2026-12-10 23:42:40.567 WARNING auth-service: Token for user=120 expires in 30s
+2026-12-10 23:49:30.544 INFO api-gateway: POST /api/orders status 201 in 554ms from 10.1.76.121
+2026-12-10 23:51:13.941 INFO auth-service: Password reset email queued for user=392
+2026-12-10 23:59:49.774 ERROR payment-service: Card declined for order=16230 status 402
+2026-12-11 00:01:16.797 WARNING auth-service: Token for user=850 expires in 30s
+2026-12-11 00:17:45.007 INFO api-gateway: POST /api/orders status 201 in 824ms from 10.2.148.171
+2026-12-11 00:19:35.201 ERROR api-gateway: Upstream payment-service returned status 502
+2026-12-11 00:26:31.629 DEBUG auth-service: Session store ping ok (2018ms)
+2026-12-11 00:30:32.722 DEBUG api-gateway: Routing request_id=659e0258814f to upstream
+2026-12-11 00:31:31.140 INFO payment-service: Refund issued for order=98566
+2026-12-11 00:35:11.839 DEBUG payment-service: Gateway response parsed in 1401ms
+2026-12-11 00:45:26.776 INFO api-gateway: GET /api/products status 200 in 1585ms from 10.3.189.240
+2026-12-11 00:54:48.687 DEBUG api-gateway: Routing request_id=d9750f00d5ab to upstream
+2026-12-11 00:56:00.842 ERROR auth-service: LDAP connection timeout after 3314ms
+2026-12-11 00:58:57.708 INFO user-service: New user registered user=681
+2026-12-11 01:14:23.302 INFO auth-service: User 861 logged out
+2026-12-11 01:15:27.847 DEBUG api-gateway: Routing request_id=a3086e48e4e5 to upstream
+2026-12-11 01:16:56.782 WARNING api-gateway: Slow upstream response 1174ms for GET /api/orders
+2026-12-11 01:18:30.524 INFO auth-service: Token refreshed for user=974
+2026-12-11 01:19:19.263 DEBUG api-gateway: Header validation passed request_id=9b9a3a55aff7
+2026-12-11 01:23:11.347 DEBUG auth-service: Token cache lookup for user=419 took 4786ms
+2026-12-11 01:31:57.540 DEBUG payment-service: Gateway response parsed in 882ms
+2026-12-11 01:32:30.051 ERROR auth-service: LDAP connection timeout after 397ms
+2026-12-11 01:32:51.925 INFO api-gateway: GET /api/users/322 status 200 in 2732ms
+2026-12-11 01:33:41.248 DEBUG api-gateway: Header validation passed request_id=dfff8cea2687
+2026-12-11 01:35:03.003 INFO api-gateway: GET /api/products status 200 in 319ms from 10.0.67.103
+2026-12-11 01:38:55.784 INFO auth-service: User 132 logged out
+2026-12-11 01:40:04.999 CRITICAL auth-service: Signing key rotation failed, all logins blocked
+2026-12-11 01:40:34.018 INFO api-gateway: POST /api/orders status 201 in 494ms from 10.1.249.249
+2026-12-11 01:41:23.484 WARNING auth-service: Rate limit close to threshold for 10.2.70.206
+2026-12-11 01:47:19.826 INFO api-gateway: GET /api/users/326 status 200 in 2978ms
+2026-12-11 01:49:27.756 DEBUG database-service: Connection pool size=122.29
+2026-12-11 01:58:08.838 ERROR api-gateway: Upstream payment-service returned status 502
+2026-12-11 01:59:03.949 INFO user-service: Avatar uploaded by user=456
+2026-12-11 01:59:18.433 INFO api-gateway: POST /api/orders status 201 in 3764ms from 10.0.154.71
+2026-12-11 01:59:29.355 WARNING auth-service: Multiple failed login attempts for user=971 from 10.3.37.75
+2026-12-11 02:01:18.291 INFO api-gateway: GET /api/users/337 status 200 in 1964ms
+2026-12-11 02:05:30.092 INFO user-service: User 306 updated profile
+2026-12-11 02:06:00.713 DEBUG payment-service: Gateway response parsed in 2083ms
+2026-12-11 02:11:36.569 INFO api-gateway: GET /api/products status 200 in 3427ms from 10.3.8.160
+2026-12-11 02:16:30.599 DEBUG api-gateway: Header validation passed request_id=b7f5155a039d
+2026-12-11 02:19:40.472 INFO database-service: Checkpoint completed in 475ms
+2026-12-11 02:20:47.559 INFO api-gateway: POST /api/orders status 201 in 4586ms from 10.2.155.127
+2026-12-11 02:23:34.706 DEBUG api-gateway: Header validation passed request_id=d06405a85bd2
+2026-12-11 02:26:37.410 INFO payment-service: Payment succeeded order=12673 amount=791.97 USD
+2026-12-11 02:27:50.450 INFO api-gateway: POST /api/orders status 201 in 4449ms from 10.1.91.129
+2026-12-11 02:32:41.455 INFO payment-service: Payment succeeded order=51620 amount=581.02 USD
+2026-12-11 02:33:33.062 INFO auth-service: User 387 logged in from 10.1.56.219
+2026-12-11 02:37:34.201 ERROR api-gateway: GET /api/orders status 500 in 788ms
+2026-12-11 02:39:17.466 ERROR api-gateway: Upstream payment-service returned status 502
+2026-12-11 02:40:25.310 INFO user-service: New user registered user=737
+2026-12-11 02:44:28.625 ERROR payment-service: Card declined for order=96624 status 402
+2026-12-11 02:44:32.751 ERROR payment-service: Payment gateway timeout after 4697ms
+2026-12-11 02:44:41.360 ERROR payment-service: Duplicate transaction detected order=68802
+2026-12-11 02:44:53.496 ERROR payment-service: Duplicate transaction detected order=96299
+2026-12-11 02:45:23.055 ERROR payment-service: Duplicate transaction detected order=76918
+2026-12-11 02:45:24.357 ERROR payment-service: Payment gateway timeout after 3041ms
+2026-12-11 02:45:24.377 ERROR payment-service: Card declined for order=49790 status 402
+2026-12-11 02:45:25.420 ERROR payment-service: Duplicate transaction detected order=53013
+2026-12-11 02:45:31.904 ERROR payment-service: Card declined for order=74107 status 402
+2026-12-11 02:46:29.089 ERROR payment-service: Card declined for order=46597 status 402
+2026-12-11 02:46:32.188 ERROR payment-service: Duplicate transaction detected order=80818
+2026-12-11 02:46:37.431 ERROR payment-service: Payment gateway timeout after 3868ms
+2026-12-11 02:46:44.588 ERROR payment-service: Payment gateway timeout after 4716ms
+2026-12-11 02:46:46.770 ERROR payment-service: Card declined for order=24952 status 402
+2026-12-11 02:47:03.998 ERROR payment-service: Payment gateway timeout after 425ms
+2026-12-11 02:47:04.570 ERROR payment-service: Payment gateway timeout after 4792ms
+2026-12-11 02:47:20.515 ERROR payment-service: Card declined for order=45481 status 402
+2026-12-11 02:47:28.215 CRITICAL payment-service: Ledger write failed: IntegrityError, payments halted
+2026-12-11 02:47:43.325 ERROR payment-service: Duplicate transaction detected order=25608
+2026-12-11 02:47:43.326 ERROR payment-service: Card declined for order=88757 status 402
+2026-12-11 02:47:47.113 ERROR payment-service: Duplicate transaction detected order=72287
+2026-12-11 02:47:57.646 ERROR payment-service: Duplicate transaction detected order=39423
+2026-12-11 02:52:24.856 INFO payment-service: Payment succeeded order=50812 amount=553.87 USD
+2026-12-11 02:54:48.332 INFO payment-service: Payment succeeded order=13181 amount=619.41 USD
+2026-12-11 03:06:11.436 DEBUG api-gateway: Routing request_id=5b078b111896 to upstream
+2026-12-11 03:08:52.178 ERROR database-service: Replication slot lag 661ms
+2026-12-11 03:18:32.800 ERROR user-service: Search index sync failed: TimeoutError
+2026-12-11 03:19:09.449 INFO auth-service: User 765 logged out
+2026-12-11 03:28:02.073 WARNING payment-service: Card expiring soon for user=942
+2026-12-11 03:34:26.652 ERROR payment-service: Card declined for order=45073 status 402
+2026-12-11 03:35:31.147 DEBUG user-service: Loaded profile for user=707 in 4117ms
+2026-12-11 03:36:53.700 INFO api-gateway: POST /api/orders status 201 in 4488ms from 10.0.125.226
+2026-12-11 03:37:24.789 INFO auth-service: User 445 logged out
+2026-12-11 03:38:36.302 INFO user-service: New user registered user=201
+2026-12-11 03:40:55.761 ERROR api-gateway: Bad gateway: upstream connect error
+2026-12-11 03:43:04.754 INFO database-service: Checkpoint completed in 3351ms
+2026-12-11 03:47:17.270 DEBUG database-service: Query plan cached for statement 92081
+2026-12-11 03:58:02.847 DEBUG auth-service: Session store ping ok (1440ms)
+2026-12-11 04:11:19.413 WARNING payment-service: Card expiring soon for user=860
+2026-12-11 04:17:21.999 DEBUG payment-service: Building payment request order=82561
+2026-12-11 04:17:35.796 INFO database-service: Backup finished successfully
+2026-12-11 04:23:10.355 INFO user-service: New user registered user=200
+2026-12-11 04:25:26.534 INFO auth-service: Password reset email queued for user=576
+2026-12-11 04:28:07.470 INFO user-service: User 203 updated profile
+2026-12-11 04:41:49.979 DEBUG auth-service: Session store ping ok (3422ms)
+2026-12-11 04:45:09.264 WARNING database-service: Connection pool 80% used
+2026-12-11 04:46:32.083 DEBUG api-gateway: Header validation passed request_id=b3edd6edb089
+2026-12-11 04:47:02.626 INFO user-service: User 564 updated profile
+2026-12-11 05:08:08.543 DEBUG database-service: Query plan cached for statement 37483
+2026-12-11 05:10:30.848 DEBUG user-service: Loaded profile for user=576 in 943ms
+2026-12-11 05:13:34.574 INFO auth-service: Token refreshed for user=834
+2026-12-11 05:13:37.585 INFO api-gateway: GET /api/products status 200 in 350ms from 10.1.245.11
+2026-12-11 05:19:40.703 INFO auth-service: Password reset email queued for user=712
+2026-12-11 05:20:08.333 WARNING payment-service: Card expiring soon for user=585
+2026-12-11 05:22:23.040 INFO api-gateway: GET /api/users/542 status 200 in 866ms
+2026-12-11 05:26:48.071 INFO payment-service: Invoice generated for order=65514
+2026-12-11 05:29:44.885 INFO user-service: User 199 updated profile
+2026-12-11 05:33:29.403 INFO user-service: New user registered user=444
+2026-12-11 05:36:09.152 DEBUG database-service: Query plan cached for statement 11487
+2026-12-11 05:38:09.466 INFO database-service: Vacuum completed on table orders
+2026-12-11 05:39:22.752 WARNING user-service: Email bounce for user=670
+2026-12-11 05:39:23.954 INFO api-gateway: GET /api/users/179 status 200 in 2819ms
+2026-12-11 05:39:45.923 INFO api-gateway: GET /api/users/275 status 200 in 3404ms
+2026-12-11 05:41:11.583 WARNING auth-service: Token for user=625 expires in 30s
+2026-12-11 05:42:20.838 WARNING user-service: Profile image too large for user=789
+2026-12-11 05:42:45.044 INFO api-gateway: GET /api/users/775 status 200 in 3349ms
+2026-12-11 05:52:28.372 INFO auth-service: User 177 logged out
+2026-12-11 05:54:04.045 DEBUG auth-service: Token cache lookup for user=748 took 2255ms
+2026-12-11 05:58:36.341 WARNING api-gateway: Deprecated API version v1 used by 10.3.72.148
+2026-12-11 06:02:05.413 WARNING auth-service: Token for user=881 expires in 30s
+2026-12-11 06:09:48.781 DEBUG auth-service: Token cache lookup for user=458 took 334ms
+2026-12-11 06:10:42.398 DEBUG api-gateway: Routing request_id=15ce6a664dc8 to upstream
+2026-12-11 06:19:15.311 DEBUG auth-service: Token cache lookup for user=146 took 527ms
+2026-12-11 06:20:24.073 DEBUG api-gateway: Routing request_id=e6697833b841 to upstream
+2026-12-11 06:35:35.446 DEBUG api-gateway: Routing request_id=9d2ce51b37e8 to upstream
+2026-12-11 06:39:08.619 INFO api-gateway: GET /api/users/229 status 200 in 2195ms
+2026-12-11 06:40:24.016 INFO database-service: Vacuum completed on table orders
+2026-12-11 06:41:12.976 INFO user-service: User 250 updated profile
+2026-12-11 06:41:51.049 DEBUG api-gateway: Header validation passed request_id=75f006c0955d
+2026-12-11 06:44:57.237 ERROR payment-service: Payment gateway timeout after 3528ms
+2026-12-11 06:56:04.487 INFO user-service: Avatar uploaded by user=926
+2026-12-11 07:04:50.054 DEBUG auth-service: Session store ping ok (2690ms)
+2026-12-11 07:07:35.630 INFO payment-service: Payment succeeded order=44123 amount=356.41 USD
+2026-12-11 07:11:00.335 ERROR api-gateway: Bad gateway: upstream connect error
+2026-12-11 07:11:47.615 INFO api-gateway: POST /api/orders status 201 in 805ms from 10.3.165.147
+2026-12-11 07:19:49.861 DEBUG api-gateway: Header validation passed request_id=ad2b2c8276a9
+2026-12-11 07:22:36.329 INFO database-service: Checkpoint completed in 302ms
+2026-12-11 07:22:46.204 INFO database-service: Checkpoint completed in 3337ms
+2026-12-11 07:23:08.586 INFO payment-service: Refund issued for order=10070
+2026-12-11 07:25:44.630 DEBUG api-gateway: Routing request_id=2f1fc132426b to upstream
+2026-12-11 07:34:52.664 INFO api-gateway: POST /api/orders status 201 in 4618ms from 10.0.22.224
+2026-12-11 07:37:35.034 INFO auth-service: Password reset email queued for user=298
+2026-12-11 07:38:39.371 INFO api-gateway: GET /api/users/569 status 200 in 2766ms
+2026-12-11 07:40:40.121 INFO payment-service: Refund issued for order=80004
+2026-12-11 07:41:56.052 ERROR database-service: Query failed: OperationalError too many connections
+2026-12-11 07:42:42.811 INFO api-gateway: GET /api/products status 200 in 4533ms from 10.1.252.106
+2026-12-11 07:46:04.749 ERROR database-service: Deadlock detected between transactions 14081
+2026-12-11 07:48:56.276 WARNING payment-service: Card expiring soon for user=278
+2026-12-11 08:00:50.757 INFO api-gateway: POST /api/orders status 201 in 589ms from 10.1.136.180
+2026-12-11 08:06:01.091 WARNING api-gateway: Slow upstream response 1826ms for GET /api/orders
+2026-12-11 08:08:39.972 DEBUG auth-service: Token cache lookup for user=412 took 1167ms
+2026-12-11 08:10:17.304 INFO api-gateway: POST /api/orders status 201 in 918ms from 10.2.171.78
+2026-12-11 08:15:51.616 DEBUG auth-service: Session store ping ok (3658ms)
+2026-12-11 08:17:11.225 INFO auth-service: User 617 logged out
+2026-12-11 08:18:44.088 INFO auth-service: User 338 logged in from 10.0.77.4
+2026-12-11 08:21:01.952 DEBUG payment-service: Building payment request order=77305
+2026-12-11 08:23:42.720 INFO api-gateway: GET /api/products status 200 in 63ms from 10.0.60.134
+2026-12-11 08:27:41.556 DEBUG payment-service: Gateway response parsed in 193ms
+2026-12-11 08:32:18.666 WARNING payment-service: Payment gateway slow: 2284ms
+2026-12-11 08:37:45.234 INFO auth-service: Password reset email queued for user=657
+2026-12-11 08:45:55.491 INFO database-service: Vacuum completed on table orders
+2026-12-11 08:47:31.915 ERROR auth-service: Invalid credentials for user=103 from 10.2.6.118
+2026-12-11 08:49:44.263 DEBUG user-service: Loaded profile for user=841 in 68ms
+2026-12-11 08:53:04.780 INFO user-service: User 855 updated profile
+2026-12-11 08:53:18.943 INFO auth-service: User 835 logged in from 10.1.110.207
+2026-12-11 08:56:15.885 ERROR auth-service: Invalid credentials for user=931 from 10.3.216.103
+2026-12-11 08:57:23.774 INFO database-service: Vacuum completed on table orders
+2026-12-11 08:57:53.690 INFO payment-service: Refund issued for order=77760
+2026-12-11 08:58:09.059 ERROR auth-service: LDAP connection timeout after 4373ms
+2026-12-11 09:10:50.865 INFO auth-service: Token refreshed for user=277
+2026-12-11 09:25:04.205 DEBUG auth-service: Token cache lookup for user=369 took 253ms
+2026-12-11 09:28:55.779 INFO auth-service: Token refreshed for user=515
+2026-12-11 09:29:43.294 WARNING api-gateway: Rate limit exceeded for 10.1.183.171
+2026-12-11 09:36:02.592 ERROR user-service: Failed to update profile for user=975: ValidationError
+2026-12-11 09:36:10.340 ERROR user-service: User 246 not found status 404
+2026-12-11 09:36:23.923 ERROR user-service: Failed to update profile for user=641: ValidationError
+2026-12-11 09:36:39.325 CRITICAL user-service: Data corruption detected in users table
+2026-12-11 09:36:55.208 ERROR user-service: Failed to update profile for user=314: ValidationError
+2026-12-11 09:36:56.110 ERROR user-service: User 560 not found status 404
+2026-12-11 09:37:26.815 CRITICAL user-service: Data corruption detected in users table
+2026-12-11 09:37:27.384 ERROR user-service: Failed to update profile for user=976: ValidationError
+2026-12-11 09:37:40.737 CRITICAL user-service: User database replica lag exceeded 60s
+2026-12-11 09:37:50.870 ERROR user-service: User 561 not found status 404
+2026-12-11 09:38:05.823 ERROR user-service: Search index sync failed: TimeoutError
+2026-12-11 09:38:28.547 ERROR user-service: Failed to update profile for user=203: ValidationError
+2026-12-11 09:38:32.719 ERROR user-service: User 170 not found status 404
+2026-12-11 09:38:37.199 ERROR user-service: User 123 not found status 404
+2026-12-11 09:38:39.654 ERROR user-service: User 299 not found status 404
+2026-12-11 09:38:42.353 ERROR user-service: Failed to update profile for user=187: ValidationError
+2026-12-11 09:38:48.062 ERROR user-service: User 214 not found status 404
+2026-12-11 09:38:56.368 ERROR user-service: Search index sync failed: TimeoutError
+2026-12-11 09:39:00.888 ERROR user-service: Search index sync failed: TimeoutError
+2026-12-11 09:39:11.262 ERROR user-service: Search index sync failed: TimeoutError
+2026-12-11 09:44:24.361 DEBUG api-gateway: Header validation passed request_id=ec50ace480a5
+2026-12-11 09:49:23.703 ERROR user-service: Failed to update profile for user=378: ValidationError
+2026-12-11 09:50:53.345 INFO payment-service: Payment succeeded order=65465 amount=668.95 USD
+2026-12-11 09:51:06.393 INFO user-service: New user registered user=975
+2026-12-11 09:57:17.213 WARNING user-service: Profile image too large for user=455

@@ -1,0 +1,3502 @@
+[
+  {
+    "timestamp": "2026-12-10T12:00:09.256Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=4cc7cda21f2f to upstream",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T12:08:26.726Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=153",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T12:17:27.296Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 962ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T12:22:23.030Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 768 not found status 404",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T12:22:26.601Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=68830",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T12:24:23.219Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=257: ValidationError",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T12:30:49.495Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 4525ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T12:31:03.865Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=b92da22b21df to upstream",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T12:34:49.817Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Gateway response parsed in 1880ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T12:40:14.566Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 2864ms from 10.1.135.34",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T12:46:23.124Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "JWT signature verification failed: InvalidSignatureError",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T12:46:56.875Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 1867ms from 10.2.156.182",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T12:48:21.386Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Multiple failed login attempts for user=637 from 10.2.4.78",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T12:53:17.850Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 3469ms from 10.0.96.225",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T12:53:23.767Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/690 status 200 in 4290ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:00:02.947Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Multiple failed login attempts for user=831 from 10.3.176.63",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:01:17.212Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Query failed: OperationalError too many connections",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:01:29.088Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Backup finished successfully",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:10:04.198Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=527",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T13:14:03.361Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 1577ms from 10.0.76.62",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:25:30.438Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/760 status 200 in 3173ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:26:05.334Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=306",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:30:41.582Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 1972ms from 10.1.156.117",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:32:44.005Z",
+    "level": "WARNING",
+    "service": "database-service",
+    "message": "Connection pool 80% used",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:34:46.743Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 2349ms from 10.0.254.214",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:37:34.061Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Building payment request order=53383",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:38:08.898Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Rate limit exceeded for 10.1.82.118",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:41:32.654Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=947 took 3712ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:44:17.048Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Retrying charge for order=77763 (attempt 2)",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:46:46.956Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 467 updated profile",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:49:15.135Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Bad gateway: upstream connect error",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T13:49:16.607Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=35032",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:52:03.774Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/398 status 200 in 2501ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:53:50.910Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=8caef9ec6d44",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:53:53.785Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Payment gateway slow: 3198ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:57:22.773Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 245 logged out",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T13:58:09.152Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Replication slot lag 216ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:01:10.264Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=36440 amount=576.36 USD",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:05:14.904Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Connection pool size=802.69",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:06:23.962Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Token for user=693 expires in 30s",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:10:24.141Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Building payment request order=71573",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:05.678Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Card expiring soon for user=846",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:04.362Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/128 status 200 in 3736ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:38:57.951Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "Invalid credentials for user=210 from 10.3.64.39",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T14:39:52.524Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=760",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:59.779Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "Invalid credentials for user=822 from 10.1.67.22",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:46:01.061Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 3179ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:55:34.142Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Building payment request order=65381",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T14:57:16.172Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (332ms)",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T14:57:17.291Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Deadlock detected between transactions 91134",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:04:10.161Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Query failed: OperationalError too many connections",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:09:40.130Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=324 took 4547ms",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:10:14.625Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 294ms from 10.3.76.46",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:19:26.295Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Query failed: OperationalError too many connections",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:29:42.500Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Gateway response parsed in 3030ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:30:12.188Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=24089",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T15:34:29.550Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Slow upstream response 1698ms for GET /api/orders",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:34:58.438Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=597",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T15:37:30.905Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=936",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:44:48.725Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/855 status 200 in 2376ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:53:32.862Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=fc9476b1a18b to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T15:54:41.243Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Payment gateway slow: 2473ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T15:55:27.657Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (1404ms)",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T16:14:35.422Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=445",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T16:19:21.429Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/198 status 200 in 2962ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T16:21:08.670Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Upstream payment-service returned status 502",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T16:22:40.205Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 3270ms from 10.3.226.109",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T16:23:20.219Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Deadlock detected between transactions 94320",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T16:26:47.685Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=649",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T16:27:50.978Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=c080aba49e07",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T16:31:19.613Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/116 status 200 in 3521ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T16:32:40.126Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=24566",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T16:42:21.474Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (194ms)",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T16:43:13.015Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=450",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T16:50:00.953Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=1f4a8ca1ab85 to upstream",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T16:52:42.266Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=45338",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T16:57:32.810Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 654 logged out",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T17:00:02.507Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=202",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T17:04:48.645Z",
+    "level": "CRITICAL",
+    "service": "api-gateway",
+    "message": "All upstreams down, returning 503 to every client",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T17:07:17.912Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 1020ms from 10.3.71.241",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T17:15:12.134Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=146 took 957ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T17:15:36.016Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=582 in 2082ms",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T17:17:38.902Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Cache hit for user=248",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T17:34:54.375Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (2737ms)",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T17:41:21.787Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 665ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T17:43:41.511Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Vacuum completed on table orders",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T17:44:35.660Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 999ms from 10.2.232.127",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T17:48:43.299Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "LDAP connection timeout after 3904ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T17:56:59.507Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=330",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T18:02:39.182Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Profile image too large for user=151",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T18:05:43.636Z",
+    "level": "CRITICAL",
+    "service": "payment-service",
+    "message": "Payment gateway unavailable: all charges failing",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:10:11.915Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Deprecated API version v1 used by 10.0.137.40",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:14:57.985Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 3070ms from 10.2.89.29",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:18:57.426Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=57069",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T18:19:23.184Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Payment gateway slow: 4464ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T18:32:04.344Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 1532ms from 10.0.59.133",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T18:32:50.463Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 816 logged out",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:36:01.751Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 151 logged in from 10.2.124.254",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:36:12.157Z",
+    "level": "WARNING",
+    "service": "database-service",
+    "message": "Connection pool 80% used",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:36:23.591Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=449",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T18:37:20.863Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Slow upstream response 4706ms for GET /api/orders",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T18:39:04.061Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=2f9f02e5ea7c to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:39:20.774Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Backup finished successfully",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:39:49.222Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=62742",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:40:47.834Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 500 updated profile",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T18:47:07.673Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=856",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:52:31.091Z",
+    "level": "CRITICAL",
+    "service": "auth-service",
+    "message": "Auth database unreachable: ConnectionRefusedError",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T18:54:00.019Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Profile image too large for user=240",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T19:00:36.831Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=725",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T19:05:07.641Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=441 took 2484ms",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T19:05:09.912Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=28373 amount=382.58 USD",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T19:10:45.272Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Query plan cached for statement 54375",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T19:12:34.820Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/157 status 200 in 1428ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T19:13:12.217Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Profile image too large for user=264",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T19:17:17.551Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=638",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T19:21:32.903Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=80284",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T19:22:42.817Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Slow upstream response 2361ms for GET /api/orders",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T19:31:05.949Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=904",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T19:39:20.906Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=113 in 3323ms",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T19:40:26.369Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=975",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T19:42:04.422Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=d6642fe8a21c",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T19:49:19.061Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=195",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T19:53:53.803Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Gateway response parsed in 3140ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T19:56:44.366Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=737",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T19:57:12.303Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=282 in 3981ms",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T19:59:22.528Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=28141",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T20:05:26.755Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "Invalid credentials for user=989 from 10.2.7.88",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:05:36.824Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Search index sync failed: TimeoutError",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T20:07:07.668Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 1165ms from 10.3.112.169",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T20:10:34.383Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 575 logged out",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T20:12:34.854Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=b783e1d5d264",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T20:15:15.886Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=287 took 2518ms",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:18:16.582Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Connection pool size=547.56",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:19:19.165Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 460 logged out",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:26:27.521Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=ded7945e980b to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:27:29.095Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/826 status 200 in 331ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:28:58.718Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Retrying charge for order=81945 (attempt 2)",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T20:31:42.644Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/331 status 200 in 3631ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:32:08.439Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=97350 amount=254.37 USD",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:43:35.986Z",
+    "level": "CRITICAL",
+    "service": "user-service",
+    "message": "Data corruption detected in users table",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T20:44:33.640Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 117ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:50:19.953Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 3902ms from 10.2.204.92",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T20:54:11.177Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Multiple failed login attempts for user=954 from 10.1.139.145",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T20:57:12.468Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 331ms from 10.3.224.21",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:01:29.211Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=179 took 3537ms",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:02:25.411Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=341",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:05:07.410Z",
+    "level": "CRITICAL",
+    "service": "user-service",
+    "message": "Data corruption detected in users table",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:05:18.822Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 492 logged out",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:05:21.367Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (3383ms)",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:05:34.032Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Rate limit exceeded for 10.3.62.134",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:07:21.699Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=438",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T21:09:28.265Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Cache hit for user=336",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:09:49.643Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=154",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:12:21.663Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/661 status 200 in 3660ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:15:49.550Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 671 logged out",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:16:58.863Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=69759 amount=656.41 USD",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:17:41.826Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 912 logged in from 10.3.252.78",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:24:41.389Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/760 status 200 in 619ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:26:36.300Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=91506",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:26:45.274Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 125ms from 10.0.212.6",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:27:07.027Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=b29769b2f2cf",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:29:23.397Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Card expiring soon for user=431",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:29:41.407Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Token for user=187 expires in 30s",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:31:00.808Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/714 status 200 in 876ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:31:16.155Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Query plan cached for statement 71352",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:33:02.894Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (1986ms)",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:39:15.253Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/482 status 200 in 3886ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:45:47.193Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=86662 amount=516.86 USD",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T21:49:10.074Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Card expiring soon for user=402",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:54:56.708Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Deprecated API version v1 used by 10.1.44.183",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T21:59:19.962Z",
+    "level": "WARNING",
+    "service": "database-service",
+    "message": "Disk usage at 82%",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:00:46.649Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Email bounce for user=960",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T22:01:15.228Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=88372 amount=433.92 USD",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T22:01:28.441Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "GET /api/orders status 500 in 2002ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:04:13.108Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 2225ms from 10.0.222.76",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:05:23.141Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Vacuum completed on table orders",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:06:42.135Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=98111",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T22:08:04.218Z",
+    "level": "WARNING",
+    "service": "database-service",
+    "message": "Disk usage at 82%",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:11:21.361Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Cache hit for user=631",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:16:07.757Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 1395ms from 10.0.232.81",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:20:31.302Z",
+    "level": "CRITICAL",
+    "service": "payment-service",
+    "message": "Ledger write failed: IntegrityError, payments halted",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:21:05.510Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=d6f34d9bb918 to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:21:52.222Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=91bd4f306b1a",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:28:51.691Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 274 updated profile",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:32:11.306Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 1552ms from 10.3.1.18",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T22:32:50.637Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "JWT signature verification failed: InvalidSignatureError",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:32:59.575Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=29446",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T22:36:39.366Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Cache hit for user=609",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:51:13.770Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=62194",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-10T22:56:27.268Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=880 took 1907ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T23:01:22.876Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Building payment request order=13317",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T23:01:48.787Z",
+    "level": "CRITICAL",
+    "service": "api-gateway",
+    "message": "TLS certificate expired",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T23:04:18.601Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Rate limit close to threshold for 10.3.137.153",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T23:05:52.553Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Profile image too large for user=588",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-10T23:12:41.986Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=452",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-10T23:17:32.849Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=716: ValidationError",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T23:25:56.099Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 614 updated profile",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-10T23:26:33.057Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=c2d031ad1bc6",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T23:27:44.080Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 3775ms from 10.3.113.52",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-10T23:39:20.645Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=63170",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-10T23:41:02.972Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Profile image too large for user=607",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-10T23:42:40.567Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Token for user=120 expires in 30s",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T23:49:30.544Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 554ms from 10.1.76.121",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-10T23:51:13.941Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=392",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-10T23:59:49.774Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=16230 status 402",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T00:01:16.797Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Token for user=850 expires in 30s",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T00:17:45.007Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 824ms from 10.2.148.171",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T00:19:35.201Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Upstream payment-service returned status 502",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T00:26:31.629Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (2018ms)",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T00:30:32.722Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=659e0258814f to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T00:31:31.140Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=98566",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T00:35:11.839Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Gateway response parsed in 1401ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T00:45:26.776Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 1585ms from 10.3.189.240",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T00:54:48.687Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=d9750f00d5ab to upstream",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T00:56:00.842Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "LDAP connection timeout after 3314ms",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T00:58:57.708Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=681",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:14:23.302Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 861 logged out",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:15:27.847Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=a3086e48e4e5 to upstream",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:16:56.782Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Slow upstream response 1174ms for GET /api/orders",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:18:30.524Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=974",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:19:19.263Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=9b9a3a55aff7",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:23:11.347Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=419 took 4786ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:31:57.540Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Gateway response parsed in 882ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:32:30.051Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "LDAP connection timeout after 397ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:32:51.925Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/322 status 200 in 2732ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:33:41.248Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=dfff8cea2687",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:35:03.003Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 319ms from 10.0.67.103",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:38:55.784Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 132 logged out",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:40:04.999Z",
+    "level": "CRITICAL",
+    "service": "auth-service",
+    "message": "Signing key rotation failed, all logins blocked",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:40:34.018Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 494ms from 10.1.249.249",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:41:23.484Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Rate limit close to threshold for 10.2.70.206",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:47:19.826Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/326 status 200 in 2978ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:49:27.756Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Connection pool size=122.29",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T01:58:08.838Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Upstream payment-service returned status 502",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:59:03.949Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=456",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:59:18.433Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 3764ms from 10.0.154.71",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T01:59:29.355Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Multiple failed login attempts for user=971 from 10.3.37.75",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:01:18.291Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/337 status 200 in 1964ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:05:30.092Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 306 updated profile",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:06:00.713Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Gateway response parsed in 2083ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:11:36.569Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 3427ms from 10.3.8.160",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:16:30.599Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=b7f5155a039d",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:19:40.472Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 475ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:20:47.559Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 4586ms from 10.2.155.127",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:23:34.706Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=d06405a85bd2",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:26:37.410Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=12673 amount=791.97 USD",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:27:50.450Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 4449ms from 10.1.91.129",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:32:41.455Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=51620 amount=581.02 USD",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:33:33.062Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 387 logged in from 10.1.56.219",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:37:34.201Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "GET /api/orders status 500 in 788ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:39:17.466Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Upstream payment-service returned status 502",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:40:25.310Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=737",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:44:28.625Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=96624 status 402",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:44:32.751Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment gateway timeout after 4697ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:44:41.360Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=68802",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:44:53.496Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=96299",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:45:23.055Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=76918",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:45:24.357Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment gateway timeout after 3041ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:45:24.377Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=49790 status 402",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:45:25.420Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=53013",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:45:31.904Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=74107 status 402",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:46:29.089Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=46597 status 402",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:46:32.188Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=80818",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:46:37.431Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment gateway timeout after 3868ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:46:44.588Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment gateway timeout after 4716ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:46:46.770Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=24952 status 402",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:47:03.998Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment gateway timeout after 425ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:47:04.570Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment gateway timeout after 4792ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:47:20.515Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=45481 status 402",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:47:28.215Z",
+    "level": "CRITICAL",
+    "service": "payment-service",
+    "message": "Ledger write failed: IntegrityError, payments halted",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:47:43.325Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=25608",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:47:43.326Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=88757 status 402",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:47:47.113Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=72287",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:47:57.646Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=39423",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T02:52:24.856Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=50812 amount=553.87 USD",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T02:54:48.332Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=13181 amount=619.41 USD",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:06:11.436Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=5b078b111896 to upstream",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T03:08:52.178Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Replication slot lag 661ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:18:32.800Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Search index sync failed: TimeoutError",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T03:19:09.449Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 765 logged out",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:28:02.073Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Card expiring soon for user=942",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:34:26.652Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=45073 status 402",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T03:35:31.147Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=707 in 4117ms",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T03:36:53.700Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 4488ms from 10.0.125.226",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:37:24.789Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 445 logged out",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:38:36.302Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=201",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T03:40:55.761Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Bad gateway: upstream connect error",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:43:04.754Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 3351ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:47:17.270Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Query plan cached for statement 92081",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T03:58:02.847Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (1440ms)",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T04:11:19.413Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Card expiring soon for user=860",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T04:17:21.999Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Building payment request order=82561",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T04:17:35.796Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Backup finished successfully",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T04:23:10.355Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=200",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T04:25:26.534Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=576",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T04:28:07.470Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 203 updated profile",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T04:41:49.979Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (3422ms)",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T04:45:09.264Z",
+    "level": "WARNING",
+    "service": "database-service",
+    "message": "Connection pool 80% used",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T04:46:32.083Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=b3edd6edb089",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T04:47:02.626Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 564 updated profile",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:08:08.543Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Query plan cached for statement 37483",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:10:30.848Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=576 in 943ms",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T05:13:34.574Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=834",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:13:37.585Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 350ms from 10.1.245.11",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:19:40.703Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=712",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:20:08.333Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Card expiring soon for user=585",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:22:23.040Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/542 status 200 in 866ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T05:26:48.071Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=65514",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:29:44.885Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 199 updated profile",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T05:33:29.403Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=444",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T05:36:09.152Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Query plan cached for statement 11487",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:38:09.466Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Vacuum completed on table orders",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:39:22.752Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Email bounce for user=670",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T05:39:23.954Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/179 status 200 in 2819ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T05:39:45.923Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/275 status 200 in 3404ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T05:41:11.583Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Token for user=625 expires in 30s",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T05:42:20.838Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Profile image too large for user=789",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:42:45.044Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/775 status 200 in 3349ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:52:28.372Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 177 logged out",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T05:54:04.045Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=748 took 2255ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T05:58:36.341Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Deprecated API version v1 used by 10.3.72.148",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:02:05.413Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Token for user=881 expires in 30s",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:09:48.781Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=458 took 334ms",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:10:42.398Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=15ce6a664dc8 to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:19:15.311Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=146 took 527ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T06:20:24.073Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=e6697833b841 to upstream",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T06:35:35.446Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=9d2ce51b37e8 to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:39:08.619Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/229 status 200 in 2195ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:40:24.016Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Vacuum completed on table orders",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:41:12.976Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 250 updated profile",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:41:51.049Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=75f006c0955d",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T06:44:57.237Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment gateway timeout after 3528ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T06:56:04.487Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=926",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T07:04:50.054Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (2690ms)",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:07:35.630Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=44123 amount=356.41 USD",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T07:11:00.335Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Bad gateway: upstream connect error",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T07:11:47.615Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 805ms from 10.3.165.147",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T07:19:49.861Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=ad2b2c8276a9",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:22:36.329Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 302ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:22:46.204Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 3337ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:23:08.586Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=10070",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T07:25:44.630Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=2f1fc132426b to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:34:52.664Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 4618ms from 10.0.22.224",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:37:35.034Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=298",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:38:39.371Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/569 status 200 in 2766ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T07:40:40.121Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=80004",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:41:56.052Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Query failed: OperationalError too many connections",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:42:42.811Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 4533ms from 10.1.252.106",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T07:46:04.749Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Deadlock detected between transactions 14081",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T07:48:56.276Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Card expiring soon for user=278",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T08:00:50.757Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 589ms from 10.1.136.180",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:06:01.091Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Slow upstream response 1826ms for GET /api/orders",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:08:39.972Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=412 took 1167ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:10:17.304Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 918ms from 10.2.171.78",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T08:15:51.616Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (3658ms)",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:17:11.225Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 617 logged out",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:18:44.088Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 338 logged in from 10.0.77.4",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:21:01.952Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Building payment request order=77305",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T08:23:42.720Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 63ms from 10.0.60.134",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:27:41.556Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Gateway response parsed in 193ms",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:32:18.666Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Payment gateway slow: 2284ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T08:37:45.234Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=657",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:45:55.491Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Vacuum completed on table orders",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T08:47:31.915Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "Invalid credentials for user=103 from 10.2.6.118",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T08:49:44.263Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=841 in 68ms",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:53:04.780Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 855 updated profile",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T08:53:18.943Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 835 logged in from 10.1.110.207",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:56:15.885Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "Invalid credentials for user=931 from 10.3.216.103",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T08:57:23.774Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Vacuum completed on table orders",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T08:57:53.690Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Refund issued for order=77760",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T08:58:09.059Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "LDAP connection timeout after 4373ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:10:50.865Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=277",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:25:04.205Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=369 took 253ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:28:55.779Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=515",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:29:43.294Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Rate limit exceeded for 10.1.183.171",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:36:02.592Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=975: ValidationError",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T09:36:10.340Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 246 not found status 404",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T09:36:23.923Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=641: ValidationError",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:36:39.325Z",
+    "level": "CRITICAL",
+    "service": "user-service",
+    "message": "Data corruption detected in users table",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:36:55.208Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=314: ValidationError",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:36:56.110Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 560 not found status 404",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:37:26.815Z",
+    "level": "CRITICAL",
+    "service": "user-service",
+    "message": "Data corruption detected in users table",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T09:37:27.384Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=976: ValidationError",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:37:40.737Z",
+    "level": "CRITICAL",
+    "service": "user-service",
+    "message": "User database replica lag exceeded 60s",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T09:37:50.870Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 561 not found status 404",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:38:05.823Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Search index sync failed: TimeoutError",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:38:28.547Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=203: ValidationError",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:38:32.719Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 170 not found status 404",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T09:38:37.199Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 123 not found status 404",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:38:39.654Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 299 not found status 404",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:38:42.353Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=187: ValidationError",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:38:48.062Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 214 not found status 404",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:38:56.368Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Search index sync failed: TimeoutError",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T09:39:00.888Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Search index sync failed: TimeoutError",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T09:39:11.262Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Search index sync failed: TimeoutError",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:44:24.361Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=ec50ace480a5",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:49:23.703Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=378: ValidationError",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T09:50:53.345Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=65465 amount=668.95 USD",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T09:51:06.393Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=975",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T09:57:17.213Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Profile image too large for user=455",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T10:03:06.643Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=549 in 3276ms",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:06:22.281Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=987: ValidationError",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T10:12:23.056Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment gateway timeout after 1669ms",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T10:18:46.485Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Session store ping ok (2686ms)",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:18:47.864Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=649 in 546ms",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T10:20:53.524Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Rate limit exceeded for 10.1.73.221",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:23:18.058Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Deprecated API version v1 used by 10.1.68.77",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T10:26:36.862Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Backup finished successfully",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T10:33:56.927Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=879",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:34:14.550Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/760 status 200 in 3649ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T10:35:09.091Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=613",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:35:24.673Z",
+    "level": "ERROR",
+    "service": "auth-service",
+    "message": "JWT signature verification failed: InvalidSignatureError",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:38:39.350Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 354 logged in from 10.2.13.218",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:39:57.345Z",
+    "level": "DEBUG",
+    "service": "database-service",
+    "message": "Query plan cached for statement 17577",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T10:47:25.650Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Card declined for order=93817 status 402",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:53:09.054Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=905 took 4404ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:54:31.304Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "User 495 not found status 404",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T10:56:43.119Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 910 logged out",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T11:03:12.371Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=163",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T11:10:11.082Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=945",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:10:16.556Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=93637",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:11:23.140Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "New user registered user=721",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T11:20:48.977Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Password reset email queued for user=259",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T11:22:06.437Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Query failed: OperationalError too many connections",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:24:48.066Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Backup finished successfully",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:26:56.582Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=907",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T11:26:57.586Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=732 in 614ms",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T11:27:45.433Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Deprecated API version v1 used by 10.3.211.62",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:28:39.810Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Multiple failed login attempts for user=257 from 10.2.200.251",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T11:31:25.597Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Cache hit for user=643",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:33:15.439Z",
+    "level": "DEBUG",
+    "service": "payment-service",
+    "message": "Building payment request order=74572",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:48:11.484Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/798 status 200 in 187ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T11:50:04.305Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=168",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T11:50:12.446Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=68414",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:50:50.081Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/641 status 200 in 2265ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T11:54:26.465Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Upstream payment-service returned status 502",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:00:07.439Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Cache hit for user=417",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:01:40.785Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Retrying charge for order=10743 (attempt 2)",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T12:07:35.311Z",
+    "level": "CRITICAL",
+    "service": "database-service",
+    "message": "Disk full on /var/lib/postgresql, writes blocked",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:09:56.569Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Rate limit exceeded for 10.2.67.242",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T12:16:09.906Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Bad gateway: upstream connect error",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T12:17:19.334Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Rate limit exceeded for 10.0.70.83",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:23:07.004Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 242 logged in from 10.0.157.7",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:33:44.079Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/550 status 200 in 58ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:40:36.351Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 1842ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:41:06.200Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=957 took 3143ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T12:42:28.899Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/903 status 200 in 2464ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:42:29.557Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=14131",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T12:51:01.908Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 2354ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T12:55:57.556Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 1059ms from 10.0.82.82",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T12:59:55.215Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "Avatar uploaded by user=763",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:04:46.786Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Card expiring soon for user=594",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T13:07:08.863Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=3c10316d3f63",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:12:29.547Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Cache hit for user=687",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T13:14:33.940Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "GET /api/orders status 500 in 1559ms",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:16:45.051Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 1621ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T13:19:49.288Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 223 updated profile",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T13:20:34.410Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Search index sync failed: TimeoutError",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T13:25:30.690Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=83284",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:27:32.622Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Deprecated API version v1 used by 10.2.159.91",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T13:28:54.583Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 984 logged out",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T13:32:13.341Z",
+    "level": "WARNING",
+    "service": "database-service",
+    "message": "Connection pool 80% used",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T13:32:16.263Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 4743ms from 10.1.39.186",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:35:34.619Z",
+    "level": "WARNING",
+    "service": "user-service",
+    "message": "Profile image too large for user=216",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:42:25.772Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "Rate limit close to threshold for 10.0.172.111",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:42:38.732Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 890 logged in from 10.2.68.12",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:42:50.262Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 3985ms from 10.0.99.82",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T13:46:13.340Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Cache hit for user=312",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T13:52:41.645Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=43eb4ff02cc9",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T13:55:14.214Z",
+    "level": "ERROR",
+    "service": "user-service",
+    "message": "Failed to update profile for user=843: ValidationError",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T13:59:12.032Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Upstream payment-service returned status 502",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:00:03.577Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Backup finished successfully",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:07:54.064Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Backup finished successfully",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:08:09.084Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Slow upstream response 1968ms for GET /api/orders",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:09:46.350Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/users/550 status 200 in 1200ms",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:17:05.628Z",
+    "level": "WARNING",
+    "service": "database-service",
+    "message": "Slow query detected: 3062ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:19:19.042Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "POST /api/orders status 201 in 4221ms from 10.1.64.57",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:20:50.961Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=69028 amount=689.14 USD",
+    "host": "pay-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:23:07.600Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=b58674b5e631 to upstream",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:23:40.504Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Header validation passed request_id=6ab1cdb61da4",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:26:37.628Z",
+    "level": "ERROR",
+    "service": "api-gateway",
+    "message": "Bad gateway: upstream connect error",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:28:01.806Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=94817",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:29:04.376Z",
+    "level": "ERROR",
+    "service": "database-service",
+    "message": "Query failed: OperationalError too many connections",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:36:50.102Z",
+    "level": "INFO",
+    "service": "api-gateway",
+    "message": "GET /api/products status 200 in 3261ms from 10.1.165.250",
+    "host": "gw-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:36:59.019Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User 452 logged out",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:44:26.533Z",
+    "level": "DEBUG",
+    "service": "auth-service",
+    "message": "Token cache lookup for user=802 took 2917ms",
+    "host": "auth-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:45:40.085Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 581 updated profile",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:52:40.713Z",
+    "level": "WARNING",
+    "service": "database-service",
+    "message": "Disk usage at 82%",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:52:40.933Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "Token refreshed for user=688",
+    "host": "auth-1"
+  },
+  {
+    "timestamp": "2026-12-11T14:55:50.038Z",
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Duplicate transaction detected order=56500",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T14:58:29.639Z",
+    "level": "DEBUG",
+    "service": "api-gateway",
+    "message": "Routing request_id=c2589de2cf26 to upstream",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T15:05:34.777Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 496 updated profile",
+    "host": "usr-3"
+  },
+  {
+    "timestamp": "2026-12-11T15:07:10.160Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Payment succeeded order=77681 amount=368.23 USD",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T15:08:41.075Z",
+    "level": "WARNING",
+    "service": "api-gateway",
+    "message": "Rate limit exceeded for 10.3.119.58",
+    "host": "gw-1"
+  },
+  {
+    "timestamp": "2026-12-11T15:09:18.830Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Checkpoint completed in 2516ms",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T15:15:53.501Z",
+    "level": "WARNING",
+    "service": "payment-service",
+    "message": "Retrying charge for order=33444 (attempt 2)",
+    "host": "pay-2"
+  },
+  {
+    "timestamp": "2026-12-11T15:18:25.234Z",
+    "level": "DEBUG",
+    "service": "user-service",
+    "message": "Loaded profile for user=819 in 3559ms",
+    "host": "usr-1"
+  },
+  {
+    "timestamp": "2026-12-11T15:19:14.850Z",
+    "level": "INFO",
+    "service": "database-service",
+    "message": "Vacuum completed on table orders",
+    "host": "db-1"
+  },
+  {
+    "timestamp": "2026-12-11T15:22:41.775Z",
+    "level": "INFO",
+    "service": "user-service",
+    "message": "User 310 updated profile",
+    "host": "usr-2"
+  },
+  {
+    "timestamp": "2026-12-11T15:23:32.701Z",
+    "level": "INFO",
+    "service": "payment-service",
+    "message": "Invoice generated for order=71506",
+    "host": "pay-2"
+  }
+]

@@ -1,0 +1,49 @@
+# Full stack: PostgreSQL + FastAPI backend + React frontend (nginx).
+#   docker compose up --build        then open http://localhost:8080
+# Secrets come from the .env file (copy .env.example to .env first).
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-logs}
+      POSTGRES_USER: ${POSTGRES_USER:-loguser}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-loguser} -d ${POSTGRES_DB:-logs}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-loguser}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-logs}
+      API_KEY: ${API_KEY:?Set API_KEY in .env}
+      DEMO_MODE: ${DEMO_MODE:-true}
+      DEMO_LIVE: ${DEMO_LIVE:-true}
+      RETENTION_DAYS: ${RETENTION_DAYS:-30}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+volumes:
+  pgdata:

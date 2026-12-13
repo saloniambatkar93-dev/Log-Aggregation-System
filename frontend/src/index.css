@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-ink-950 text-mist-100 font-sans antialiased; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { @apply bg-ink-600 rounded; }
+  :focus-visible { @apply outline outline-2 outline-accent outline-offset-2; }
+}
+
+@layer components {
+  .panel { @apply bg-ink-800 border border-ink-700 rounded-lg; }
+  .panel-title { @apply text-sm font-medium text-mist-300 mb-3; }
+  .btn { @apply inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-sm border border-ink-600 bg-ink-700 hover:bg-ink-600 text-mist-100 disabled:opacity-40 disabled:cursor-not-allowed; }
+  .btn-primary { @apply bg-accent-dim border-accent-dim hover:bg-accent text-white; }
+  .btn-danger { @apply border-sev-error/40 text-sev-error hover:bg-sev-error/10 bg-transparent; }
+  .input { @apply bg-ink-900 border border-ink-600 rounded-md px-3 py-1.5 text-sm text-mist-100 placeholder:text-mist-600 w-full; }
+  .th { @apply text-left text-xs font-medium text-mist-500 px-3 py-2 border-b border-ink-700 whitespace-nowrap; }
+  .td { @apply px-3 py-2 text-sm border-b border-ink-700/60; }
+  @media (prefers-reduced-motion: no-preference) {
+    .flash-in { animation: flash 1.4s ease-out; }
+  }
+}
+@keyframes flash { from { background-color: rgba(91,164,255,.22); } to { background-color: transparent; } }
